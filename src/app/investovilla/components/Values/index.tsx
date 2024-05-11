@@ -130,6 +130,81 @@ export default function OurValuess() {
 					/>
 				</section>
 			</section>
+			<section
+				className="container mx-auto text-sm grid lg:grid-cols-2 gap-[80px]"
+				style={{
+					marginTop: "clamp(60px, 4vw, 180px)",
+				}}
+			>
+				<section>
+					<div
+						className={"text-[color:var(--yellow)] font-[700] title-badge"}
+						style={{
+							letterSpacing: "3px",
+						}}
+						data-aos="fade-down"
+					>
+						What we are building
+					</div>
+					<h2
+						className="outfit font-[700] leading-[1.5]"
+						style={{
+							fontSize: "clamp(24px, 4vw, 40px)",
+						}}
+					>
+						We Are Building Operating System for the food secure Africa and the
+						Global Food Powerhouse of the Future
+					</h2>
+					<p className="mt-3">
+						On mission to transition Africa from a hungry continent to a food
+						self-sufficient continent and the leading global food powerhouse
+						while adding in additional $3 trillion to Africa's GDP by 2034,
+						Farmplexus is a pioneering agtech company offers a comprehensive
+						suite of data-driven protocols and services that allow smallholder
+						farmers to increase yield per hectare, connect seamlessly to the
+						market at fair prices, and incorporate environment-friendly farming
+						practices.
+					</p>
+				</section>
+				<section>
+					<div
+						className={"text-[color:var(--yellow)] font-[700] title-badge"}
+						style={{
+							letterSpacing: "3px",
+						}}
+						data-aos="fade-down"
+					>
+						Our Theory
+					</div>
+					<h2
+						className="outfit font-[700] leading-[1.5]"
+						style={{
+							fontSize: "clamp(24px, 4vw, 40px)",
+						}}
+					>
+						Our Theory Of Change:
+					</h2>
+					<p className="mt-3">
+						Africa historically underperforms when it comes to agricultural
+						productivity. Using tomatoes as an example, the PwC reports that
+						while Nigeria on average produces between 2 to 7 tons per hectare
+						with a national average of 3.91 ton/ha, the Netherlands cultivates
+						yields of up to 507.04ton/ha. Our solution is constructed on
+						proposition that if farmers are empowered with right skills and
+						knowledge and provided with all the resource they need and provided
+						with data protocols to measure all the farm productivity factors and
+						provide them step-by-step guidance that will naturally increase
+						yield per hectare. With data-based ecosystem, new levels of
+						efficiency will emerge to drive down production cost and crystalize
+						the best connecting points between the markets and the farms and
+						reduce wastage. With low-cost sustainability practices in place,
+						waste reduce and yield per hectare increased we will require less
+						(less, in factor of tens) including less land and forest to grow
+						enough food for Africa and sustain significant prosperity for our
+						rural economies and farmers.
+					</p>
+				</section>
+			</section>
 		</section>
 	);
 }
