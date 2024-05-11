@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+    --foreground: #30665F;
+    --yellow: #f6d273;
+    --hover-grey: rgba(138 138 138 / 0.1);
+    --text-grey: #d0d0d0;
+    --greenish-blue: rgb(34, 47, 45);
+    --grayish-blue: #505b59;
+    --green: #142220;
+    --dark-grey: #222f2d;
+}
+
+body{
+    font-optical-sizing: auto;
+    font: {
+        family: "Montserrat", sans-serif;
+        style: normal;
+        size: clamp(16px, 1vw, 18px)
+    }
+}
+
+.border-grey{
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.outfit{
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.title-badge {
+    padding: 13px 19px;
+    background-color: rgba(255, 255, 255, .06);
+    font-weight: 400;
+    border-radius: 5px;
+    display: inline-block;
+    margin-bottom: clamp(12px, 4vw, 35px)
+}
+
