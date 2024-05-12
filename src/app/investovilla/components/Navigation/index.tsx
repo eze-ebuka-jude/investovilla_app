@@ -6,6 +6,7 @@ import { GoArrowUpRight } from "react-icons/go";
 import { CiLogin } from "react-icons/ci";
 import { RxHamburgerMenu } from "react-icons/rx";
 import MobileNavigation from "../MobileNavigation";
+import Link from "next/link";
 
 export default function Navigation() {
 	const toggleState = useState<boolean>(false);
@@ -13,17 +14,23 @@ export default function Navigation() {
 		<nav className="flex-1 z-[1]">
 			<ul className="items-center font-[600] lg:flex hidden">
 				<div className="flex-1 justify-center flex items-center">
-					<li className="mx-3">Investovilla</li>
-					<li className="mx-3">Project</li>
+					<Link href="/investovilla">
+						<li className="mx-3">Investovilla</li>
+					</Link>
+					<Link href="/project">
+						<li className="mx-3">Project</li>
+					</Link>
 				</div>
 				<div className="flex items-center">
 					<li className="mx-3">
-						<Button className="bg-transparent border-[color:var(--foreground)] border-[1px] text-[color:var(--foreground)] ">
-							<div className="flex items-center">
-								<span className="mr-2">Login</span>
-								<CiLogin className="text-lg text-[color:var(--foreground)]" />
-							</div>
-						</Button>
+						<Link href={"https://investovilla.amstevehouse.com/auth/login/"}>
+							<Button className="bg-transparent border-[color:var(--foreground)] border-[1px] text-[color:var(--foreground)] ">
+								<div className="flex items-center">
+									<span className="mr-2">Login</span>
+									<CiLogin className="text-lg text-[color:var(--foreground)]" />
+								</div>
+							</Button>
+						</Link>
 					</li>
 					<li className="mx-3">
 						<Button>
