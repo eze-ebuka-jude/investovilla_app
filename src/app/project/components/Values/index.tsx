@@ -158,7 +158,7 @@ export default function OurValuess() {
 					<p className="mt-3">
 						On mission to transition Africa from a hungry continent to a food
 						self-sufficient continent and the leading global food powerhouse
-						while adding in additional $3 trillion to Africa's GDP by 2034,
+						while adding in additional $3 trillion to Africa&apos;s GDP by 2034,
 						Farmplexus is a pioneering agtech company offers a comprehensive
 						suite of data-driven protocols and services that allow smallholder
 						farmers to increase yield per hectare, connect seamlessly to the
