@@ -15,7 +15,7 @@ const Accordion = ({ index, title, description }: AccordionProps) => {
 	return (
 		<div className="h-fit">
 			<div
-				className="bg-[color:var(--greenish-blue)] min-h-[56px] h-full rounded-[10px] flex w-full px-5 py-3"
+				className="bg-[color:var(--greenish-blue)] min-h-[56px] h-full rounded-[10px] flex w-full px-5 py-3 items-center"
 				data-aos="slide-up"
 				onClick={() => setOpen(!open)}
 			>
