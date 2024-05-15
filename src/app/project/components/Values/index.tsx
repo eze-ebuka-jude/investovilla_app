@@ -106,7 +106,7 @@ export default function OurValuess() {
 						What Values and Commitment We Provide For Our Cutomers
 					</h2>
 					<img
-						src="/man.png"
+						src="/black-man_1.jpg"
 						alt=""
 						className="rounded-[35px] mt-[34px] rounded-es-[150px] w-full"
 					/>

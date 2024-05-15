@@ -46,7 +46,7 @@ export default function Navigation() {
 				className="justify-end items-center lg:hidden flex"
 				onClick={() => toggleState[1](true)}
 			>
-				<RxHamburgerMenu className="text-2xl" />
+				<RxHamburgerMenu className="text-2xl cursor-pointer" />
 			</div>
 			<MobileNavigation toggleState={toggleState} />
 		</nav>

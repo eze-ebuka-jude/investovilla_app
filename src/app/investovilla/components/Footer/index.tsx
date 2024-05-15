@@ -37,7 +37,7 @@ export default function Footer() {
 			}}
 		>
 			<section className="container mx-auto w-full">
-				<section className="flex items-center justify-center sm:flex-row flex-col">
+				{/* <section className="flex items-center justify-center sm:flex-row flex-col">
 					<img src="/logo.png" alt="" className="h-[100px]" />
 					<span className="border-[color:var(--grayish-blue)] border-r-0 border mx-[50px] h-[56px] sm:flex hidden" />
 					<ul className="social-profile list-style flex items-center sm:mt-0 mt-8">
@@ -63,7 +63,7 @@ export default function Footer() {
 						</li>
 					</ul>
 				</section>
-				<hr className="border-[color:var(--grayish-blue)] my-8" />
+				<hr className="border-[color:var(--grayish-blue)] my-8" /> */}
 				<section className="grid sm:grid-cols-2 mx-auto w-full px-5 gap-[40px] max-w-[500px]">
 					<section className="flex flex-col text-xs">
 						{/* <h4
@@ -141,7 +141,7 @@ export default function Footer() {
 				>
 					©2024 Copyright All Rights Reserved by{" "}
 					<span className="text-[color:var(--yellow)]">
-						Farmplexus Inc. or its affiliates
+						Amstevehouse Inc. or its affiliates
 					</span>
 				</p>
 			</section>

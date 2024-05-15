@@ -14,10 +14,10 @@ export default function InvestovillaPage() {
 			<section className="flex-1 flex flex-col">
 				<Header />
 				<Carousel />
-				<CountMetrics />
+				{/* <CountMetrics /> */}
+				<WhyChooseUs />
 				<OurServices />
 				<Values />
-				<WhyChooseUs />
 				<HowItWorks />
 			</section>
 			<Footer />

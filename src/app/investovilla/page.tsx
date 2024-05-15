@@ -1,7 +1,7 @@
 import React from "react";
 import Header from "./components/Header";
 import Carousel from "./components/Carousel";
-import CountMetrics from "./components/CountMetrics";
+// import CountMetrics from "./components/CountMetrics";
 import Footer from "./components/Footer";
 import OurServices from "./components/OurServices";
 import Values from "./components/Values";
@@ -14,9 +14,9 @@ export default function InvestovillaPage() {
 			<section className="flex-1 flex flex-col">
 				<Header />
 				<Carousel />
-				<CountMetrics />
-				<Values />
+				{/* <CountMetrics /> */}
 				<WhyChooseUs />
+				<Values />
 			</section>
 			<Footer />
 		</main>

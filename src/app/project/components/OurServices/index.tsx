@@ -77,7 +77,7 @@ export default function OurServices() {
 						What Services We Provide For Your Business
 					</h2>
 					<img
-						src="/work.png"
+						src="/team.jpg"
 						alt=""
 						className="rounded-[35px] mt-[34px] rounded-es-[150px] w-full"
 					/>

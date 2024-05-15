@@ -12,8 +12,9 @@ import { Carousel as CarouselWrapper } from "react-responsive-carousel";
 interface PageProps {
 	title: string;
 	description: string;
+	imageLink: string;
 }
-function Page({ title, description }: PageProps) {
+function Page({ title, description, imageLink }: PageProps) {
 	return (
 		<section
 			className={twMerge(
@@ -67,11 +68,11 @@ function Page({ title, description }: PageProps) {
 						</Button>
 					</div>
 				</div>
-				<div className="lg:mt-0 mt-8 hidden lg:flex ml-5">
+				<div className="lg:mt-0 mt-2 hidden lg:flex ml-6">
 					<img
-						src="/woman.png"
+						src={imageLink}
 						alt=""
-						className="lg:h-auto h-[400px] object-contain"
+						className=" h-[30rem] object-contain"
 					/>
 				</div>
 			</section>
@@ -98,14 +99,17 @@ export default function Carousel() {
 			<Page
 				title="Invest in High-Impact Ventures with Guaranteed 100x Return."
 				description="Embark on a transformative investment journey with our high-impact ventures, promising not just financial gains but a profound societal change"
+				imageLink="/black-woman_2.png"
 			/>
 			<Page
 				title="Maximizing returns with global hectocorn venture financing."
 				description="Elevate your investment strategy with our unparalleled risk-adjusted multi-level venture financing into global hectocorns."
+				imageLink="/black-man_2.png"
 			/>
 			<Page
 				title="Revolutionizing startup financing for easy investing and high returns."
 				description="From knowhow and training; to cutting-edge technology; to improved inputs; to cheap hassle-free credit; to access to service providers and market."
+				imageLink="/black-woman_1.png"
 			/>
 		</CarouselWrapper>
 	);

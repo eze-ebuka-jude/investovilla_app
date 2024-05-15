@@ -16,7 +16,7 @@ interface ReasonProps {
 const Reason = ({ icon, title, description }: ReasonProps) => {
 	return (
 		<div data-aos="zoom-in" className="w-full h-full cursor-pointer">
-			<div className="border border-[#f5c645] w-full h-full hover:shadow-xl shadow-lg rounded-lg hover:scale-110 hover:rotate-3 transition-all ease-in-out duration-500 p-3 text-xs leading-[1.5] bg-[color:var(--yellow)]">
+			<div className="border border-[color:var(--hover-grey)] w-full h-full hover:shadow-xl shadow-lg rounded-lg hover:scale-110 hover:rotate-3 transition-all ease-in-out duration-500 p-3 text-xs leading-[1.5] bg-[color:var(--hover-grey)]">
 				<div className="flex items-center justify-center">{icon}</div>
 				<h1 className="font-[700] text-center outfit text-lg mb-3 text-[color:var(--foreground)]">
 					{title}
@@ -29,7 +29,7 @@ const Reason = ({ icon, title, description }: ReasonProps) => {
 export default function WhyChooseUs() {
 	return (
 		<section
-			className="bg-[color:var(--yellow)] min-h-[400px] p-5"
+			className="bg-[color:var(--white)] min-h-[400px] p-5"
 			style={{
 				paddingBlock: "clamp(40px, 7vw, 80px)",
 			}}

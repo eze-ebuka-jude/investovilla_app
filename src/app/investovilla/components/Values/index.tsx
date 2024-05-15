@@ -106,9 +106,9 @@ export default function OurValuess() {
 				</section>
 				<section className="row-start-1 lg:row-auto">
 					<img
-						src="/man.png"
+						src="/black-man_1.jpg"
 						alt=""
-						className="rounded-[35px] mt-[34px] rounded-es-[150px] w-full"
+						className="rounded-[35px] mt-[30px] rounded-es-[150px] w-full"
 					/>
 
 					<motion.img

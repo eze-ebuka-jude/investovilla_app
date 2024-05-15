@@ -46,7 +46,7 @@ export default function MobileNavigation({
 				animate="open"
 				exit="closed"
 				variants={variants}
-				className="bg-[color:var(--yellow)] max-w-[400px] w-full h-screen fixed top-0 px-[25px] flex flex-col pb-16"
+				className="bg-white max-w-[400px] w-full h-screen fixed top-0 px-[25px] flex flex-col pb-16"
 			>
 				<header className="flex justify-between w-full items-center py-3">
 					<img src="/logo.png" alt="" className="h-[50px]" />
@@ -77,7 +77,7 @@ export default function MobileNavigation({
 									<span className="ml-3">+3929 299 999</span>
 								</li>
 							</section>
-							<ul className="social-profile list-style flex items-center mt-8">
+							{/* <ul className="social-profile list-style flex items-center mt-8">
 								<li className="w-[32px] h-[32px] rounded-[2px] bg-[color:var(--foreground)] flex items-center justify-center mr-3">
 									<a className="facebook" target="_blank" href="#">
 										<TiSocialFacebook className="text-white text-lg" />
@@ -98,7 +98,7 @@ export default function MobileNavigation({
 										<TiSocialYoutube className="text-white text-lg" />
 									</a>
 								</li>
-							</ul>
+							</ul> */}
 						</div>
 						<div className="grid gap-3 w-full pb-3">
 							<li className="w-full">
