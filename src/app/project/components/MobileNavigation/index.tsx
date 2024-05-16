@@ -1,22 +1,17 @@
 "use client";
 
 /* eslint-disable @next/next/no-img-element */
-import React, { useState } from "react";
+import React from "react";
 import Modal from "../../../components/Modal";
 import Close from "../../../components/Close";
 import Button from "../../../components/Button";
 import { CiLogin } from "react-icons/ci";
-import { GoArrowUpRight } from "react-icons/go";
 import { VscMail } from "react-icons/vsc";
 import { MdPhone } from "react-icons/md";
-import {
-	TiSocialFacebook,
-	TiSocialInstagram,
-	TiSocialLinkedin,
-	TiSocialYoutube,
-} from "react-icons/ti";
 import { motion } from "framer-motion";
 import { ReactState } from "../../../../utils/types";
+import Link from "next/link";
+import { GoArrowRight } from "react-icons/go";
 
 export default function MobileNavigation({
 	toggleState,
@@ -110,12 +105,14 @@ export default function MobileNavigation({
 								</Button>
 							</li>
 							<li className="shrink-0 w-full">
-								<Button className="w-full">
-									<div className="flex items-center justify-between">
-										<span className="mr-2">Get Started Now</span>
-										<GoArrowUpRight className="text-lg" />
-									</div>
-								</Button>
+								<Link href={"/contactUs"}>
+									<Button className="w-full sm:w-[auto]">
+										<div className="flex items-center">
+											<span className="mr-2">Get Started Now</span>
+											<GoArrowRight className="text-lg" />
+										</div>
+									</Button>
+								</Link>
 							</li>
 						</div>
 					</ul>

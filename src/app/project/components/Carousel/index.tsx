@@ -8,6 +8,7 @@ import Button from "../../../components/Button";
 import { GoArrowRight } from "react-icons/go";
 import "react-responsive-carousel/lib/styles/carousel.min.css"; // requires a loader
 import { Carousel as CarouselWrapper } from "react-responsive-carousel";
+import Link from "next/link";
 
 interface PageProps {
 	title: string;
@@ -60,12 +61,14 @@ function Page({ title, description, imageLink }: PageProps) {
 						{description}
 					</p>
 					<div data-aos="flip-up">
-						<Button>
-							<div className="flex items-center">
-								<span className="mr-2">Get Started Now</span>
-								<GoArrowRight className="text-lg" />
-							</div>
-						</Button>
+						<Link href={"/contactUs"}>
+							<Button className="w-full sm:w-[auto]">
+								<div className="flex items-center">
+									<span className="mr-2">Get Started Now</span>
+									<GoArrowRight className="text-lg" />
+								</div>
+							</Button>
+						</Link>
 					</div>
 				</div>
 				<div className="lg:mt-0 mt-8 hidden lg:flex ml-5">

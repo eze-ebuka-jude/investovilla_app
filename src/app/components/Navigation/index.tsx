@@ -15,7 +15,9 @@ export default function Navigation() {
 			<ul className="items-center font-[600] lg:flex hidden">
 				<div className="flex-1 justify-center flex items-center">
 					<Link href="/investovilla">
-						<li className="mx-3">Investovilla</li>
+						<li className="mx-3 text-[color:var(--foreground)]">
+							Investovilla
+						</li>
 					</Link>
 					<Link href="/project">
 						<li className="mx-3">Project</li>
@@ -33,7 +35,7 @@ export default function Navigation() {
 						</Link>
 					</li>
 					<li className="mx-3">
-						<Link href="/contacts">
+						<Link href="/contactUs">
 							<Button>
 								<div className="flex items-center">
 									<span className="mr-2">Get Started Now</span>

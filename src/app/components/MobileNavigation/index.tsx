@@ -6,17 +6,12 @@ import Modal from "../Modal";
 import Close from "../Close";
 import Button from "../Button";
 import { CiLogin } from "react-icons/ci";
-import { GoArrowUpRight } from "react-icons/go";
+import Link from "next/link";
 import { VscMail } from "react-icons/vsc";
 import { MdPhone } from "react-icons/md";
-import {
-	TiSocialFacebook,
-	TiSocialInstagram,
-	TiSocialLinkedin,
-	TiSocialYoutube,
-} from "react-icons/ti";
 import { motion } from "framer-motion";
 import { ReactState } from "../../../utils/types";
+import { GoArrowRight } from "react-icons/go";
 
 export default function MobileNavigation({
 	toggleState,
@@ -109,13 +104,16 @@ export default function MobileNavigation({
 									</div>
 								</Button>
 							</li>
+
 							<li className="shrink-0 w-full">
-								<Button className="w-full">
-									<div className="flex items-center justify-between">
-										<span className="mr-2">Get Started Now</span>
-										<GoArrowUpRight className="text-lg" />
-									</div>
-								</Button>
+								<Link href="/contactUs">
+									<Button>
+										<div className="flex items-center">
+											<span className="mr-2">Get Started Now</span>
+											<GoArrowRight className="text-lg" />
+										</div>
+									</Button>
+								</Link>
 							</li>
 						</div>
 					</ul>

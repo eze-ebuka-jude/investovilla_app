@@ -6,6 +6,7 @@ import React from "react";
 import { FaRegCircleDot } from "react-icons/fa6";
 import Button from "../Button";
 import { GoArrowRight } from "react-icons/go";
+import Link from "next/link";
 
 interface ValuesProps {
 	name: string;
@@ -80,12 +81,14 @@ export default function OurValuess() {
 					</section>
 
 					<div data-aos="flip-up" className="flex w-full justify-end mt-8">
-						<Button className="w-full sm:w-[auto]">
-							<div className="flex items-center">
-								<span className="mr-2">Get Started Now</span>
-								<GoArrowRight className="text-lg" />
-							</div>
-						</Button>
+						<Link href="/contactUs">
+							<Button>
+								<div className="flex items-center">
+									<span className="mr-2">Get Started Now</span>
+									<GoArrowRight className="text-lg" />
+								</div>
+							</Button>
+						</Link>
 					</div>
 
 					<motion.img

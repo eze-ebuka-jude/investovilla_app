@@ -10,6 +10,7 @@ import "react-responsive-carousel/lib/styles/carousel.min.css"; // requires a lo
 import { Carousel as CarouselWrapper } from "react-responsive-carousel";
 import AwesomeSlider from "react-awesome-slider";
 import "react-awesome-slider/dist/styles.css";
+import Link from "next/link";
 
 interface PageProps {
 	title: string;
@@ -62,12 +63,14 @@ function Page({ title, description, imageLink }: PageProps) {
 						{description}
 					</p>
 					<div data-aos="flip-up">
-						<Button>
-							<div className="flex items-center">
-								<span className="mr-2">Get Started Now</span>
-								<GoArrowRight className="text-lg" />
-							</div>
-						</Button>
+						<Link href="/contactUs">
+							<Button>
+								<div className="flex items-center">
+									<span className="mr-2">Get Started Now</span>
+									<GoArrowRight className="text-lg" />
+								</div>
+							</Button>
+						</Link>
 					</div>
 				</div>
 				<div className="lg:mt-0 mt-2 hidden lg:flex ml-6">

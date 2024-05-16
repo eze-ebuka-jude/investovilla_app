@@ -18,7 +18,7 @@ export default function Navigation() {
 						<li className="mx-3">Investovilla</li>
 					</Link>
 					<Link href="/project">
-						<li className="mx-3">Project</li>
+						<li className="mx-3 text-[color:var(--foreground)]">Project</li>
 					</Link>
 				</div>
 				<div className="flex items-center">
@@ -33,12 +33,14 @@ export default function Navigation() {
 						</Link>
 					</li>
 					<li className="mx-3">
-						<Button>
-							<div className="flex items-center">
-								<span className="mr-2">Get Started Now</span>
-								<GoArrowUpRight className="text-lg" />
-							</div>
-						</Button>
+						<Link href="/contactUs">
+							<Button>
+								<div className="flex items-center">
+									<span className="mr-2">Get Started Now</span>
+									<GoArrowUpRight className="text-lg" />
+								</div>
+							</Button>
+						</Link>
 					</li>
 				</div>
 			</ul>
