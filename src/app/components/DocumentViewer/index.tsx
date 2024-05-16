@@ -62,7 +62,6 @@ export default function Sample() {
 	}
 
 	const handleNextPage = () => {
-		console.log(flipBook?.current);
 		if (!flipBook?.current) return;
 		flipBook.current.pageFlip().flipNext();
 	};
@@ -73,10 +72,8 @@ export default function Sample() {
 	};
 
 	const handleFlip = ({ data: pageNumber }: { data: number }) => {
-		console.log(pageNumber, numPages);
 		setCurrentPage(pageNumber);
 	};
-	console.log(numPages, currentPage);
 
 	return (
 		<div className="w-fit mx-auto pt-8" ref={setContainerRef}>

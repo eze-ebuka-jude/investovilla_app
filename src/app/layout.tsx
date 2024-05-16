@@ -5,6 +5,8 @@ import { useEffect } from "react";
 import "./globals.scss";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 export default function RootLayout({
 	children,
@@ -35,6 +37,7 @@ export default function RootLayout({
 			</head>
 			<body>
 				{children}
+				<ToastContainer />
 				<div id="modal" />
 			</body>
 		</html>
