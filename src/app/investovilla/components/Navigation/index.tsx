@@ -35,7 +35,9 @@ export default function Navigation() {
 					<li className="mx-3">
 						<Button>
 							<div className="flex items-center">
-								<span className="mr-2">Get Started Now</span>
+								<span className="mr-2">
+									<Link href="/contactUs">Get Started Now</Link>
+								</span>
 								<GoArrowUpRight className="text-lg" />
 							</div>
 						</Button>
