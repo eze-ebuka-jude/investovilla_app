@@ -2,9 +2,9 @@
 
 /* eslint-disable @next/next/no-img-element */
 import React, { useState } from "react";
-import Modal from "../../../components/Modal";
-import Close from "../../../components/Close";
-import Button from "../../../components/Button";
+import Modal from "../Modal";
+import Close from "../Close";
+import Button from "../Button";
 import { CiLogin } from "react-icons/ci";
 import { GoArrowUpRight } from "react-icons/go";
 import { VscMail } from "react-icons/vsc";
@@ -16,7 +16,7 @@ import {
 	TiSocialYoutube,
 } from "react-icons/ti";
 import { motion } from "framer-motion";
-import { ReactState } from "../../../../utils/types";
+import { ReactState } from "../../../utils/types";
 
 export default function MobileNavigation({
 	toggleState,

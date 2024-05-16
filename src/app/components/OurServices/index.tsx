@@ -4,7 +4,7 @@
 import { motion } from "framer-motion";
 import React from "react";
 import { FaRegCircleDot } from "react-icons/fa6";
-import Button from "../../../components/Button";
+import Button from "../Button";
 import { GoArrowRight } from "react-icons/go";
 
 interface ServiceProps {

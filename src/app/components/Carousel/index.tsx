@@ -4,10 +4,12 @@
 import React from "react";
 import styles from "./index.module.scss";
 import { twMerge } from "tailwind-merge";
-import Button from "../../../components/Button";
+import Button from "../Button";
 import { GoArrowRight } from "react-icons/go";
 import "react-responsive-carousel/lib/styles/carousel.min.css"; // requires a loader
 import { Carousel as CarouselWrapper } from "react-responsive-carousel";
+import AwesomeSlider from "react-awesome-slider";
+import "react-awesome-slider/dist/styles.css";
 
 interface PageProps {
 	title: string;
@@ -69,11 +71,7 @@ function Page({ title, description, imageLink }: PageProps) {
 					</div>
 				</div>
 				<div className="lg:mt-0 mt-2 hidden lg:flex ml-6">
-					<img
-						src={imageLink}
-						alt=""
-						className=" h-[30rem] object-contain"
-					/>
+					<img src={imageLink} alt="" className=" h-[30rem] object-contain" />
 				</div>
 			</section>
 			<div className="absolute top-0 h-full w-full">

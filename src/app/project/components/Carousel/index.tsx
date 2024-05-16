@@ -12,8 +12,9 @@ import { Carousel as CarouselWrapper } from "react-responsive-carousel";
 interface PageProps {
 	title: string;
 	description: string;
+	imageLink: string;
 }
-function Page({ title, description }: PageProps) {
+function Page({ title, description, imageLink }: PageProps) {
 	return (
 		<section
 			className={twMerge(
@@ -68,7 +69,7 @@ function Page({ title, description }: PageProps) {
 					</div>
 				</div>
 				<div className="lg:mt-0 mt-8 hidden lg:flex ml-5">
-					<img src="/man-laptop.png" alt="" className="lg:h-auto h-[400px]" />
+					<img src={imageLink} alt="" className="lg:h-auto h-[400px]" />
 				</div>
 			</section>
 			<div className="absolute top-0 h-full w-full">
@@ -96,14 +97,17 @@ export default function Carousel() {
 				description="Using data to power small-scale producer to grow more per hectare.
 						From guess work to efficiency, productivity and profiteering through
 						sustainability"
+				imageLink="/small-scale.jpeg"
 			/>
 			<Page
 				title="Leading The Africa Food Revolution"
 				description="From A Hungry Continent to Food Self-sufficient Africa to the Global Food Powerhouse"
+				imageLink="/food-revolution.jpeg"
 			/>
 			<Page
 				title="Everything you need to become productive"
 				description="From knowhow and training; to cutting-edge technology; to improved inputs; to cheap hassle-free credit; to access to service providers and market."
+				imageLink="/empower.jpeg"
 			/>
 		</CarouselWrapper>
 	);

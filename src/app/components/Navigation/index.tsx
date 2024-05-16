@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import Button from "../../../components/Button";
+import Button from "../Button";
 import { GoArrowUpRight } from "react-icons/go";
 import { CiLogin } from "react-icons/ci";
 import { RxHamburgerMenu } from "react-icons/rx";
@@ -33,12 +33,14 @@ export default function Navigation() {
 						</Link>
 					</li>
 					<li className="mx-3">
-						<Button>
-							<div className="flex items-center">
-								<span className="mr-2">Get Started Now</span>
-								<GoArrowUpRight className="text-lg" />
-							</div>
-						</Button>
+						<Link href="/contacts">
+							<Button>
+								<div className="flex items-center">
+									<span className="mr-2">Get Started Now</span>
+									<GoArrowUpRight className="text-lg" />
+								</div>
+							</Button>
+						</Link>
 					</li>
 				</div>
 			</ul>
