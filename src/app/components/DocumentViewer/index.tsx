@@ -7,6 +7,7 @@ import "react-pdf/dist/esm/Page/AnnotationLayer.css";
 import "react-pdf/dist/esm/Page/TextLayer.css";
 import HTMLFlipBook from "react-pageflip";
 import Button from "../Button";
+import { AiOutlineArrowRight, AiOutlineArrowLeft } from "react-icons/ai";
 
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import { twMerge } from "tailwind-merge";
@@ -140,14 +141,16 @@ export default function Sample() {
 					className="mr-3 h-[40px]"
 					disabled={currentPage < 2}
 				>
-					<span>Back</span>
+					{/* <span>Back</span> */}
+					<AiOutlineArrowLeft />
 				</Button>
 				<Button
 					onClick={handleNextPage}
 					className="h-[40px]"
 					disabled={currentPage >= numPages - 2}
 				>
-					<span>Next</span>
+					{/* <span>Next</span> */}
+					<AiOutlineArrowRight />
 				</Button>
 			</div>
 		</div>

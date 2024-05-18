@@ -141,7 +141,7 @@ export default function Footer() {
 				>
 					©2024 Copyright All Rights Reserved by{" "}
 					<span className="text-[color:var(--yellow)]">
-						Amstevehouse Inc. or its affiliates
+						AM-Steve House Inc. or its affiliates
 					</span>
 				</p>
 			</section>

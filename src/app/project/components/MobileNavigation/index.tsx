@@ -1,7 +1,7 @@
 "use client";
 
 /* eslint-disable @next/next/no-img-element */
-import React from "react";
+import React, { useState } from "react";
 import Modal from "../../../components/Modal";
 import Close from "../../../components/Close";
 import Button from "../../../components/Button";
@@ -19,6 +19,12 @@ export default function MobileNavigation({
 	toggleState: ReactState<boolean>;
 }) {
 	const [open, setOpen] = toggleState;
+
+	const [projectDropdown, setProjectDropdown] = useState<boolean>(false)
+
+	const toggleDropdown = () => {
+		setProjectDropdown(prevState => !prevState)
+	}
 
 	const variants = {
 		open: { width: "100%", opacity: 1 },
@@ -57,9 +63,23 @@ export default function MobileNavigation({
 								<li className="h-[56px] flex items-center font-[700]">
 									Investovilla
 								</li>
-								<li className="h-[56px] flex items-center font-[700]">
+								{/* <li className="h-[56px] flex items-center font-[700]">
 									Project
-								</li>
+								</li> */}
+								<li className='flex h-[26px] my-1 items-center font-[700] hover:bg-white hover:text-[#025750] transition-all duration-300' onClick={() => toggleDropdown()}>
+                                    <span>Projects</span>             
+                                </li>
+                                <div className={`${projectDropdown ? 'block' : 'hidden' } lg:hidden transition-all duration-500 pt-1 lg:absolute lg:bottom-0 lg:right-0 lg:transform lg:translate-y-full lg:group-hover:block w-max`}>
+                                    <ul className="bg-dark-soft lg:bg-transparent text-center flex flex-col shadow-lg rounded-lg overflow-hidden"> 
+                                        <Link href="/project">
+											<li 
+												className='hover:bg-black hover:text-white px-4 py-2  lg:text-dark-soft'
+											>
+												Farmplexus
+											</li>
+										</Link>
+                                    </ul>
+                                </div>
 							</div>
 							<hr className="border-grey border-[0px] border-b-[1px] w-full my-5 mb-8" />
 							<section className="grid gap-3">
@@ -69,7 +89,7 @@ export default function MobileNavigation({
 								</li>
 								<li className="flex items-center">
 									<MdPhone />
-									<span className="ml-3">+3929 299 999</span>
+									<span className="ml-3">+234 903 320 5259</span>
 								</li>
 							</section>
 							{/* <ul className="social-profile list-style flex items-center mt-8">

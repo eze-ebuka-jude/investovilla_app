@@ -9,15 +9,26 @@ export const ContactUs = () => {
 		firstName: string;
 		lastName: string;
 		email: string;
-		title: string;
+		phoneNumber: number;
+		linkedInProfile: string,
+		organization: string,
+		role: string,
 		message: string;
 	}>({
 		firstName: "",
 		lastName: "",
 		email: "",
-		title: "",
+		phoneNumber: Number(""),
+		linkedInProfile: "",
+		organization: "",
+		role: "",
 		message: "",
 	});
+
+	const validateEmail = (email: string) => {
+		const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+		return emailRegex.test(email)
+	}
 
 	const handleSubmit: FormEventHandler = async (
 		e: React.FormEvent<HTMLInputElement>,
@@ -43,18 +54,18 @@ export const ContactUs = () => {
 
 	return (
 		<section className="container mx-auto px-5 py-10">
-			<div className="w-full max-w-md mx-auto">
+			<div className="w-full max-w-lg mx-auto">
 				<h1 className="font-roboto text-2xl font-bold text-center text-[#333333] mb-8">
-					Contact Us
+					Invest With Us
 				</h1>
 				<form onSubmit={handleSubmit} action={"#"}>
-					<div className="flex flex-row w-full gap-x-10">
-						<div className="flex flex-col mb-6 w-full">
+					<div className="flex flex-row w-full gap-x-7">
+						<div className="flex flex-col mb-6 w-[47%]">
 							<label
 								htmlFor="firstName"
-								className="text-[#333333] font-semibold block"
+								className="text-[#333333] font-semibold block "
 							>
-								First Name
+								First Name <span className="text-red-500">*</span>
 							</label>
 							<input
 								type="text"
@@ -68,14 +79,15 @@ export const ContactUs = () => {
 															contact.firstName?.length >= 6 &&
 															"border-green-500"
 														}`}
+									required
 							/>
 						</div>
-						<div className="flex flex-col mb-6 w-full">
+						<div className="flex flex-col mb-6 w-[47%]">
 							<label
 								htmlFor="lastName"
 								className="text-[#333333] font-semibold block"
 							>
-								Last Name
+								Last Name <span className="text-red-500">*</span>
 							</label>
 							<input
 								type="text"
@@ -89,6 +101,7 @@ export const ContactUs = () => {
 															contact.lastName?.length >= 6 &&
 															"border-green-500"
 														}`}
+									required
 							/>
 						</div>
 					</div>
@@ -96,9 +109,9 @@ export const ContactUs = () => {
 					<div className="flex flex-col mb-6 w-full">
 						<label
 							htmlFor="email"
-							className="text-[#333333] font-semibold block"
+							className="text-[#333333] font-semibold block after:content-[' *'] after:color-red-300"
 						>
-							Email Address
+							Email Address <span className="text-red-500">*</span>
 						</label>
 						<input
 							type="email"
@@ -107,49 +120,124 @@ export const ContactUs = () => {
 								setContact({ ...contact, email: e.target.value })
 							}
 							placeholder="Enter Email Address"
-							className={`placeholder:text-[#c4c4c4] text-black mt-3 rounded-lg px-5 py-4 w-[32.7rem] font-semibold block
+							className={`placeholder:text-[#c4c4c4] text-black mt-3 rounded-lg px-5 py-4 w-full font-semibold block
                         outline-none border ${
 													contact.email?.includes("@") && "border-green-500"
 												}`}
+							required
 						/>
+						{!validateEmail && <span className="text-red-500">Please enter a valid email address</span>}
 					</div>
 					<div className="flex flex-col mb-6 w-full">
 						<label
-							htmlFor="title"
+							htmlFor="phone-number"
 							className="text-[#333333] font-semibold block"
 						>
-							Title
+							WhatsApp/Phone Number
+						</label>
+						<input
+							type="number"
+							id="phone-number"
+							onChange={(e) =>
+								setContact({ ...contact, phoneNumber: Number(e.target.value) })
+							}
+							placeholder="Enter Phone Number"
+							className={`placeholder:text-[#c4c4c4] text-black mt-3 rounded-lg px-5 py-4 w-full font-semibold block
+                        	outline-none border ${
+								contact.phoneNumber &&
+								"border-green-500"
+							}`}
+							required					
+						/>
+					</div>
+
+					<div className="flex flex-col mb-6 w-full">
+						<label
+							htmlFor="linkedInProfile"
+							className="text-[#333333] font-semibold block"
+						>
+							LinkedIn Profile
 						</label>
 						<input
 							type="text"
-							id="title"
+							id="linkedIn Profile"
 							onChange={(e) =>
-								setContact({ ...contact, title: e.target.value })
+								setContact({ ...contact, linkedInProfile: e.target.value })
 							}
-							placeholder="Enter Title"
-							className={`placeholder:text-[#c4c4c4] text-black mt-3 rounded-lg px-5 py-4 w-[32.7rem] font-semibold block
-                        outline-none border ${
-													contact.title?.length >= 6 && "border-green-500"
-												}`}
+							placeholder="Link to your LinkedIn Profile"
+							className={`placeholder:text-[#c4c4c4] text-black mt-3 rounded-lg px-5 py-4 w-full font-semibold block
+						outline-none border ${
+														contact.linkedInProfile?.length >= 6 &&
+														"border-green-500"
+													}`}
+								required
 						/>
 					</div>
+
+					<div className="flex flex-col mb-6 w-full">
+						<label
+							htmlFor="organization"
+							className="text-[#333333] font-semibold block"
+						>
+							Organization
+						</label>
+						<input
+							type="text"
+							id="organization"
+							onChange={(e) =>
+								setContact({ ...contact, organization: e.target.value })
+							}
+							placeholder="Enter Organization"
+							className={`placeholder:text-[#c4c4c4] text-black mt-3 rounded-lg px-5 py-4 font-semibold block
+						outline-none border ${
+														contact.organization?.length >= 6 &&
+														"border-green-500"
+													}`}
+								required
+						/>
+					</div>
+
+					<div className="flex flex-col mb-6 w-full">
+						<label
+							htmlFor="linkedInProfile"
+							className="text-[#333333] font-semibold block"
+						>
+							Position/Role
+						</label>
+						<input
+							type="text"
+							id="linkedIn Profile"
+							onChange={(e) =>
+								setContact({ ...contact, linkedInProfile: e.target.value })
+							}
+							placeholder="Link to your LinkedIn Profile"
+							className={`placeholder:text-[#c4c4c4] text-black mt-3 rounded-lg px-5 py-4 font-semibold block
+						outline-none border ${
+														contact.linkedInProfile?.length >= 6 &&
+														"border-green-500"
+													}`}
+								required
+						/>
+					</div>
+					
 					<div className="flex flex-col mb-6 w-full">
 						<label
 							htmlFor="message"
 							className="text-[#333333] font-semibold block"
 						>
-							Message
+							Your Message <span className="text-red-500">*</span>
 						</label>
 						<textarea
 							id="lastName"
 							onChange={(e) =>
 								setContact({ ...contact, message: e.target.value })
 							}
-							placeholder="Drop a message"
-							className={`placeholder:text-[#c4c4c4] text-black mt-3 rounded-lg px-5 py-4 w-[32.7rem] font-semibold block
+							placeholder="Drop a message with us"
+							className={`placeholder:text-[#c4c4c4] text-black mt-3 rounded-lg px-5 py-4 w-full font-semibold block
                         outline-none border ${
 													contact.message?.length >= 6 && "border-green-500"
 												}`}
+							required
 						/>
 					</div>
 
@@ -161,7 +249,7 @@ export const ContactUs = () => {
 								!contact.lastName ||
 								!contact.email ||
 								!contact.message ||
-								!contact.title
+								!contact.linkedInProfile || !contact.organization || !contact.role || !contact.phoneNumber
 							}
 							className="bg-[#025750] text-white font-bold w-[50%] text-lg py-4 rounded-lg my-6 disabled:opacity-70 disabled:cursor-not-allowed"
 						>

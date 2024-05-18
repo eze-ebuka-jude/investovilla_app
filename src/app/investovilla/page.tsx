@@ -18,7 +18,7 @@ export default function InvestovillaPage() {
 				{/* <CountMetrics /> */}
 				<WhyChooseUs />
 				<Values />
-				<DocumentViewer />
+				{/* <DocumentViewer /> */}
 			</section>
 			<Footer />
 		</main>

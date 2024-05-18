@@ -10,6 +10,12 @@ import Link from "next/link";
 
 export default function Navigation() {
 	const toggleState = useState<boolean>(false);
+
+	const [projectDropdown, setProjectDropdown] = useState<boolean>(false)
+
+	const toggleDropdown = () => {
+		setProjectDropdown(prevState => !prevState)
+	}
 	return (
 		<nav className="flex-1 z-[1]">
 			<ul className="items-center font-[600] lg:flex hidden">
@@ -19,9 +25,23 @@ export default function Navigation() {
 							Investovilla
 						</li>
 					</Link>
-					<Link href="/project">
+					{/* <Link href="/project">
 						<li className="mx-3">Project</li>
-					</Link>
+					</Link> */}
+					<li className='flex h-[26px] my-1 items-center font-[700] hover:bg-white hover:text-[#025750] cursor-pointer transition-all duration-300' onClick={() => toggleDropdown()}>
+						<span>Projects</span>             
+					</li>
+					<div className={`${projectDropdown ? 'block' : 'hidden' } transition-all duration-500 pt-1 lg:absolute lg:rounded-md lg:ml-[11rem] lg:shadow-md lg:bg-white lg:transform lg:translate-y-full lg:group-hover:block lg:max-w-md`}>
+						<ul className="bg-dark-soft lg:bg-transparent text-center flex flex-col shadow-lg rounded-lg overflow-hidden"> 
+							<Link href="/project">
+								<li 
+									className='hover:bg-black hover:text-white px-4 py-2  lg:text-dark-soft'
+								>
+									Farmplexus
+								</li>
+							</Link>
+						</ul>
+					</div>
 				</div>
 				<div className="flex items-center">
 					<li className="mx-3">
