@@ -7,6 +7,8 @@ import { FaRegCircleDot } from "react-icons/fa6";
 import Button from "../Button";
 import { GoArrowRight } from "react-icons/go";
 import Link from "next/link";
+import "react-responsive-carousel/lib/styles/carousel.min.css"; // requires a loader
+import { Carousel as CarouselWrapper } from "react-responsive-carousel";
 
 interface ValuesProps {
 	name: string;
@@ -109,7 +111,7 @@ export default function OurValuess() {
 				</section>
 				<section className="row-start-1 lg:row-auto">
 					<img
-						src="/black-man_1.jpg"
+						src="/presentation.jpeg"
 						alt=""
 						className="rounded-[35px] mt-[30px] rounded-es-[150px] w-full"
 					/>
