@@ -1,0 +1,110 @@
+.nav-link {
+    color: black; /* Default color */
+    text-decoration: none; /* Remove default underline */
+    border-bottom: 2px solid transparent; /* Default bottom border */
+    transition: border-bottom 0.3s; /* Smooth transition for border */
+}
+
+.nav-link:hover {
+    border-bottom: 2px solid rgba(46, 184, 117, 0.345); /* Change bottom border color on hover */
+}
+
+.nav-link.active {
+    border-bottom: 2px solid rgba(46, 184, 117, 0.345); /* Change bottom border color for active state */
+}
+.section1{
+    background-repeat: no-repeat;
+    background-image: linear-gradient(rgb(13,110,253), rgba(46, 184, 117, 0.345)), url('../images/investment5.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding: 240px 0 100px 0;
+    color: rgba(255, 255, 255, 0.8);
+}
+.carimg{
+    border-radius: 30px;
+    box-shadow: 0px 4px 8px rgba(7, 7, 7, 0.1);
+}
+._0inv{
+    font-size: 40px;
+    color: white;
+}
+._0more{
+    font-size: 20px;
+    color: rgb(0,165,81);
+}
+._0veri{
+    font-size: 20px;
+}
+._ftabt{
+    background-color: rgb(196,233,195);
+}
+
+
+
+.section3{
+    background: linear-gradient(to bottom, rgb(12 58 122), rgba(12, 58, 122, 0.363));
+}
+.section3abt{
+    background: linear-gradient(to bottom, rgb(2,160,0), rgba(3, 160, 0, 0.192));
+}
+._0bord{
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0px 4px 5px rgba(4, 30, 67, 0.29);
+}
+._0abt{
+    /* background-color:rgb(68,142,18) !important; */
+    background: linear-gradient(to bottom, rgba(68, 142, 18, 0.427), rgb(17,113,250));
+}
+
+/* how it works */
+.cardx {
+    /* width: 200px;
+    height: 300px; */
+    /* height: 300px; */
+
+    background-color: rgb(17,62,125);
+    box-shadow: 5px 5px 10px rgba(17, 62, 125, 0.356);
+    border-radius: 10px;
+    /* overflow: hidden; */
+    position: relative;
+  }
+  
+  .card-contentx {
+    padding: 20px;
+  }
+  
+  .details {
+    position: absolute;
+    bottom: 113px;
+    left: 0;
+    width: 300px;
+    padding: 20px;
+    background-color: rgba(37, 158, 75, 0.838);
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+    display: none;
+    border-radius: 15px;
+    z-index: 10000;
+    color: white;
+    
+  }
+  
+  .cardx:hover .details {
+    display: block;
+    transform: translateY(0);
+  }
+  ._0fut{
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+    color: rgb(0,165,81);
+    font-style: italic;
+  }
+  ._0fut:hover{
+    color: rgba(0, 165, 80, 0.413);
+  }
+  .ftbg{
+    background-color: rgba(56, 138, 197, 0.194);
+  }
